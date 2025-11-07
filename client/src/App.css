@@ -1,0 +1,33 @@
+body {
+  background: linear-gradient(135deg, #f0f7ff, #fff);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.card {
+  border: none !important;
+  border-radius: 14px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06) !important;
+}
+
+.btn {
+  border-radius: 10px !important;
+  font-weight: 500 !important;
+}
+
+input, select {
+  border-radius: 8px !important;
+}
+
+.video-box {
+  transition: 0.3s ease;
+}
+
+.video-box:hover {
+  transform: scale(1.01);
+}
+
+.section-title {
+  font-weight: 600;
+  color: #1a3a8f;
+}
